@@ -50,5 +50,4 @@ This POC directly demonstrates capabilities described in the written report:
 
 Built for: Cotiviti Intern Assessment, June 2025  
 Topic: Content Management in Health Care  
-Author: [Your Name]
-# healthcare-policy-intelligence
+Author: Wasiq Nabi Bakhsh
